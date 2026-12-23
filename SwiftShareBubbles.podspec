@@ -16,7 +16,7 @@ Animated Social share buttons control for iOS written in Swift. This library is 
 
   s.ios.deployment_target = '16.0'
 
-  s.source_files = 'SwiftShareBubbles/**/*'
+  s.source_files = 'SwiftShareBubbles/**/*.{swift,h}'
   s.exclude_files = 'SwiftShareBubbles/**/*.{plist}'
 
   s.resource_bundles = {
